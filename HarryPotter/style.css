@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {           
+  background-image: url(img/fondo.avif);
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+     font-family:"Harry P", sans-serif;
+     color: rgb(120, 11, 29);
+     font-size: 150px;
+     text-align: center;
+    text-shadow: 
+        2px 2px 0 #9b7e1e, 
+        -2px -2px 0 #9b7e1e, 
+        -2px 2px 0 #9b7e1e, 
+        2px -2px 0 #9b7e1e, 
+        2px 0 0 #9b7e1e, 
+        -2px 0 0 #9b7e1e, 
+        0 2px 0 #9b7e1e, 
+        0 -2px 0#9b7e1e;
+    margin-bottom: 10px;
+
+}
+
+h3 {
+     font-family:"Harry P", sans-serif;
+     color: rgb(120, 11, 29);
+     font-size: 80px;
+     text-align: center;
+     text-shadow: 
+        2px 2px 0 #9b7e1e, 
+        -2px -2px 0 #9b7e1e, 
+        -2px 2px 0 #9b7e1e, 
+        2px -2px 0 #9b7e1e, 
+        2px 0 0 #9b7e1e, 
+        -2px 0 0 #9b7e1e, 
+        0 2px 0 #9b7e1e, 
+        0 -2px 0#9b7e1e;
+    margin-bottom: 10px;
+
+}
+
+.filtro input,
+.filtro select {
+    padding: 10px 15px;
+    font-size: 1rem;
+    font-family: "Henny Penny", system-ui;
+    border: 2px solid rgb(120, 11, 29);
+    border-radius: 8px;
+    outline: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 1px 6px rgb(120, 11, 29);
+    background-color: #d6d2c8;
+    min-width: 200px;
+}
+
+.filtros {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+
+.contenedor {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.ficha {
+  background: #3A608A;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 3px 4px 8px #274669;
+  transition: transform 0.2s;
+}
+
+.ficha:hover {
+  transform: scale(1.05);
+}
+
+.ficha img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.ficha .info {
+  padding: 10px;
+}
+
+.ficha .info h2 {
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+  font-family:"Harry P", sans-serif;
+     color: rgb(5, 5, 5);
+    text-shadow: 
+        2px 2px 0 #d3b658, 
+        -2px -2px 0 #d3b658,
+        -2px 2px 0 #d3b658,
+        2px -2px 0#d3b658,
+        2px 0 0 #d3b658, 
+        -2px 0 0 #d3b658, 
+        0 2px 0 #d3b658,
+        0 -2px 0#d3b658;
+     text-align: center;
+}
+
+.ficha .info p {
+  font-size: 0.9rem;
+  margin: 3px 0;
+  font-family: "Henny Penny", system-ui;
+}
+
+.status {
+    font-family: "Harry P", sans-serif; 
+    font-size: 1.8rem;       
+    color: rgb(120, 11, 29);
+    margin-top: 10px;
+    text-align: center;
+}
